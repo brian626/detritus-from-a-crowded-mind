@@ -9,7 +9,7 @@ tags:
   - "music"
 ---
 
-So...2020's finally over. (And so is January 2021, but let's not worry about that right now...) Writing about music has felt pretty irrelevant compared to everything going on in the world - with some welcome exceptions, such as Tracy Wilson's [Turntable Report](https://tinyletter.com/turntablereport) - but at least sheltering at home gave me plenty of opportunities to fill my ears with new music! Here are my stats from last year:
+So...2020's finally over. (And so is January 2021, but let's not worry about that right now...) Writing about music has felt pretty irrelevant compared to everything going on in the world - with some welcome exceptions, such as Tracy Wilson's [Turntable Report](https://substack.com/@turntablereport) - but at least sheltering at home gave me plenty of opportunities to fill my ears with new music! Here are my stats from last year:
 
 | **Status** | **Count** | **Percentage** |
 | --- | --- | --- |
