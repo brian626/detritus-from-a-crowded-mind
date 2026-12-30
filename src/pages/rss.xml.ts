@@ -1,22 +1,29 @@
-import rss from "@astrojs/rss";
-import { getCollection } from "astro:content";
-import { getSortedPosts } from "@/utils/getSortedPosts";
-import { getPostUrl } from "@/utils/getPostPaths";
-import config from "@/config";
+import rss from '@astrojs/rss';
+import type { APIRoute } from 'astro';
+import { getCollection } from 'astro:content';
 
-export async function GET() {
-  const posts = await getCollection("posts");
-  const sortedPosts = getSortedPosts(posts);
+export const GET: APIRoute = async (context) => {
+  const siteUrl = (context.site?.toString() ?? 'https://example.com').replace(/\/+$/, '');
+  const feedUrl = `${siteUrl}/rss.xml`;
+  const posts = await getCollection('blog');
 
   return rss({
-    title: config.site.title,
-    description: config.site.description,
-    site: config.site.url,
-    items: sortedPosts.map(({ data, id, filePath }) => ({
-      link: getPostUrl(id, filePath, config.site.lang),
-      title: data.title,
-      description: data.description,
-      pubDate: new Date(data.modDatetime ?? data.pubDatetime),
+    title: 'Detritus from a Crowded Mind',
+    description: 'Essays and notes.',
+    site: siteUrl,
+    customData: [
+      `<language>en-us</language>`,
+      `<copyright>Posts licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Canonical origin: ${siteUrl}/</copyright>`,
+      `<atom:link href="${feedUrl}" rel="self" type="application/rss+xml" />`,
+    ].join(''),
+    xmlns: {
+      atom: 'http://www.w3.org/2005/Atom',
+    },
+    items: posts.map((post) => ({
+      title: post.data.title,
+      pubDate: post.data.pubDate,
+      description: post.data.description,
+      link: `${siteUrl}/blog/${post.slug}/`,
     })),
   });
-}
+};

@@ -19,3 +19,10 @@ This blog uses free and open-source software where possible. In 2027 that includ
 * [Astro](https://github.com/withastro/astro) - a framework for content-driven websites
 * [GitHub](https://github.com/) - source code management
 * [Cloudflare Pages](https://www.cloudflare.com/products/pages/) - deployment and hosting
+
+
+## AI Usage
+
+I have used, and will continue to use, AI as a tool to help configure this blog's settings, format content, and other such mechanical tasks.
+
+However, I have not and will not use AI for the writing contained here. No one wants to read that!
