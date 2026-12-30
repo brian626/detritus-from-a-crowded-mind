@@ -1,10 +1,11 @@
 ---
 title: "My Favorite Music of 2017"
 pubDatetime: 2019-01-08T12:00:00Z
-description: "Jumping in the wayback machine, here were my favorite albums of 2017 in alphabetical order. A year later, I'd say these have all held up pretty well, "
+description: "Jumping in the wayback machine, here were my favorite albums of 2017 in alphabetical order."
 tags:
   - "music"
   - "best-of"
+  - "2017"
 ---
 
 Jumping in the wayback machine, here were my favorite albums of 2017 (in alphabetical order.) A year later, I'd say these have all held up pretty well, though I haven't gone back to the King Woman album in a while.

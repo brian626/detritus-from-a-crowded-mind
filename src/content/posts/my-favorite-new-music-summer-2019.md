@@ -1,9 +1,11 @@
 ---
 title: "My Favorite New Music, Summer 2019"
 pubDatetime: 2019-10-26T12:00:00Z
-description: "Another summer recedes in the rearview mirror...hope you got out and enjoyed the hot weather while it was here I got out climbing this summer quite a "
+description: "Another summer recedes in the rearview mirror...hope you got out and enjoyed the hot weather while it was here!"
 tags:
-  - "journal"
+  - "music"
+  - "best-of"
+  - "2019"
 ---
 
 Another summer recedes in the rear-view mirror...hope you got out and enjoyed the hot weather while it was here! I got out climbing this summer quite a bit more than in the past few years, and I've got my fingers crossed for a great ice climbing season this winter!

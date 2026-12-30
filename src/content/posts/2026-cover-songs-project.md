@@ -4,6 +4,10 @@ pubDatetime: 2026-12-30T04:26:36.512Z
 description: "Every December, I do a little thing on Facebook that I call the Advent of Covers, where I post cover songs released in the past year. Here’s a recap of what I shared in 2026."
 tags:
   - "music"
+  - "2026"
+  - "best-of"
+  - "cover-songs-project"
+  - "advent-of-covers"
 ---
 
 Every December, I do a little thing on Facebook that I call the Advent of Covers, where I post cover songs released in the past year. Here's a recap of what I shared in 2026.
@@ -64,7 +68,7 @@ Borracho - A Heart Without a Home (The Hellacopters)
 
 -(16)- - Nausea (X)
 
--(16)- - Bloodstains (Agent Orange) 
+-(16)- - Bloodstains (Agent Orange)
 
 Green Sun Cult - Saturnino Hirugarrena (Fu Manchu)
 

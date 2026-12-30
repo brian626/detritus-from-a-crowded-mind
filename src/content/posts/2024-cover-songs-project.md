@@ -1,12 +1,13 @@
 ---
 title: "2024 Cover Songs Project"
 pubDatetime: 2025-01-05T12:00:00Z
-description: "If we're friends on Facebook, you've probably seen that every December I share twentyfive cover versions of songs that were released in the previous y"
+description: "Every December I share twenty-five cover versions of songs that were released in the previous year."
 tags:
   - "music"
   - "2024"
   - "best-of"
   - "cover-songs-project"
+  - "advent-of-covers"
 ---
 
 If we're friends on Facebook, you've probably seen that every December I share twenty-five cover versions of songs that were released in the previous year. This post is a recap of what I shared in 2024. Long live the cover song!
@@ -47,43 +48,43 @@ If we're friends on Facebook, you've probably seen that every December I share t
 
 **Covers I didn't end up sharing...**
 
-Half Past Two - Holiday (Turnstile)  
-Bonus Army - Oh No (Camper Van Beethoven)  
-Bonus Army - Debaser (Pixies)  
-Bonus Army - Do It Clean (Echo & the Bunnymen)  
-Bonus Army - We Saw Jerry's Daughter/Surprise Truck (Camper Van Beethoven)  
-Rick White Archive - DIVINE HAMMER (The Breeders)  
-Rick White Archive - FRENCH DISKO (Stereolab)  
-Rick White Archive - STUTTER (Elastica)  
-Rick White Archive - HOLIDAY (Weezer)  
-Rick White Archive - TRIGGER CUT (Pavement)  
-Insanity Alert - Welcome To The Moshpit (Guns n’ Roses - Welcome to the Jungle)  
-Insanity Alert - Beer In The Park (Iron Maiden - Fear of the Dark)  
-Insanity Alert - Beerless Fiesta (George Michael - Careless Whisper)  
-Slower - War Ensemble (Slayer)  
-Slower - The Antichrist (Slayer)  
-Slower - Blood Red (Slayer)  
-Slower - Dead Skin Mask (Slayer)  
-Slower - Chemical Warfare (Slayer)  
-Slower - Gates of Hell (Slayer)  
-Slower - Sins of the Dead (Slayer)  
-Slower - Haunting The Chapel (Slayer)  
-Keith Richards - I​’​m Waiting for the Man (Velvet Underground)  
-Rufus Wainwright - Perfect Day (Lou Reed)  
-Joan Jett and the Blackhearts - I'm So Free  
-Mary Gauthier - Coney Island Baby  
-Sonic Demon - No Fun (Stooges)  
-Sonic Demon - I Wanna Be Your Dog (Stooges)  
-Wizard Tattoo - In the Meantime (Helmet Cover)  
-Wizard Tattoo - Orgasmatron (Mot​ö​rhead Cover)  
-Crippled Black Phoenix - Goin' Against Your Mind (Built to Spill)  
-Celebration Summer - For Want Of (Rites of Spring)  
-Outerloop - Double Edged Knife (Slant 6)  
-dirt eater - Clean Kill (Coriky)  
-Boardroom Heroes - Circles (Dag Nasty)  
-These Estates - Fear is a Man's Best Friend (John Cale)  
-Rick White - WALKING OUT ON LOVE (The Breakaways / Nerves)  
-Rick White - HANG ON TO YOURSELF (David Bowie)  
-Rick White - HEART OF GLASS (Blondie)  
-Rick White - SUSPECT DEVICE (Stiff Little Fingers)  
+Half Past Two - Holiday (Turnstile)
+Bonus Army - Oh No (Camper Van Beethoven)
+Bonus Army - Debaser (Pixies)
+Bonus Army - Do It Clean (Echo & the Bunnymen)
+Bonus Army - We Saw Jerry's Daughter/Surprise Truck (Camper Van Beethoven)
+Rick White Archive - DIVINE HAMMER (The Breeders)
+Rick White Archive - FRENCH DISKO (Stereolab)
+Rick White Archive - STUTTER (Elastica)
+Rick White Archive - HOLIDAY (Weezer)
+Rick White Archive - TRIGGER CUT (Pavement)
+Insanity Alert - Welcome To The Moshpit (Guns n’ Roses - Welcome to the Jungle)
+Insanity Alert - Beer In The Park (Iron Maiden - Fear of the Dark)
+Insanity Alert - Beerless Fiesta (George Michael - Careless Whisper)
+Slower - War Ensemble (Slayer)
+Slower - The Antichrist (Slayer)
+Slower - Blood Red (Slayer)
+Slower - Dead Skin Mask (Slayer)
+Slower - Chemical Warfare (Slayer)
+Slower - Gates of Hell (Slayer)
+Slower - Sins of the Dead (Slayer)
+Slower - Haunting The Chapel (Slayer)
+Keith Richards - I​’​m Waiting for the Man (Velvet Underground)
+Rufus Wainwright - Perfect Day (Lou Reed)
+Joan Jett and the Blackhearts - I'm So Free
+Mary Gauthier - Coney Island Baby
+Sonic Demon - No Fun (Stooges)
+Sonic Demon - I Wanna Be Your Dog (Stooges)
+Wizard Tattoo - In the Meantime (Helmet Cover)
+Wizard Tattoo - Orgasmatron (Mot​ö​rhead Cover)
+Crippled Black Phoenix - Goin' Against Your Mind (Built to Spill)
+Celebration Summer - For Want Of (Rites of Spring)
+Outerloop - Double Edged Knife (Slant 6)
+dirt eater - Clean Kill (Coriky)
+Boardroom Heroes - Circles (Dag Nasty)
+These Estates - Fear is a Man's Best Friend (John Cale)
+Rick White - WALKING OUT ON LOVE (The Breakaways / Nerves)
+Rick White - HANG ON TO YOURSELF (David Bowie)
+Rick White - HEART OF GLASS (Blondie)
+Rick White - SUSPECT DEVICE (Stiff Little Fingers)
 Rick White - CRUEL TO BE KIND (Nick Lowe)

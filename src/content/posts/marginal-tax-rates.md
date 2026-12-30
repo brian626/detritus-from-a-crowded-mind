@@ -1,7 +1,7 @@
 ---
 title: "Marginal Tax Rates"
 pubDatetime: 2019-01-08T12:00:00Z
-description: "Recently, the topic of raising marginal tax rates on highincome individuals has touched off a firestorm of confusion and pearlclutching. I'd written u"
+description: "Marginal tax rates are really not that hard to understand."
 tags:
   - "personal-finance"
   - "lifehacker"

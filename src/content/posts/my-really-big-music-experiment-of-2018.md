@@ -1,9 +1,11 @@
 ---
 title: "My Really Big Music Experiment of 2018"
 pubDatetime: 2019-01-10T12:00:00Z
-description: "It's a common pattern  in your teens and twenties, you're really into music. Discovering new bands is effortless, since you're totally plugged into yo"
+description: "The start of my big experiment"
 tags:
   - "music"
+  - "2018"
+  - "really-big-music-experiment"
 ---
 
 It's a common pattern - in your teens and twenties, you're _**really**_ into music. Discovering new bands is effortless, since you're totally plugged into your scene, and going to concerts and festivals with friends is a big part of your life.

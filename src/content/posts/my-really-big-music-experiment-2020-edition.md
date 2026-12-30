@@ -1,10 +1,12 @@
 ---
 title: "My Really Big Music Experiment, 2020 Edition"
 pubDatetime: 2021-01-29T12:00:00Z
-description: "So...2020's finally over. And so is January 2021, but let's not worry about that right now... Writing about music has felt pretty irrelevant compared "
+description: "My year in music, 2020 edition"
 tags:
   - "2020"
   - "best-of"
+  - "really-big-music-experiment"
+  - "music"
 ---
 
 So...2020's finally over. (And so is January 2021, but let's not worry about that right now...) Writing about music has felt pretty irrelevant compared to everything going on in the world - with some welcome exceptions, such as Tracy Wilson's [Turntable Report](https://tinyletter.com/turntablereport) - but at least sheltering at home gave me plenty of opportunities to fill my ears with new music! Here are my stats from last year:
@@ -16,7 +18,7 @@ So...2020's finally over. (And so is January 2021, but let's not worry about tha
 | Didn't like it | 1768 | 60% |
 | Total | 2960 |  |
 
-[Like last year](https://detritusfromacrowdedmind.wordpress.com/2020/01/18/my-really-big-music-experiment-2019-edition/), I completely failed in my goal to reduce the overall number of albums I heard. I suspect the pandemic played a major role in that - not only did I have more time than ever to keep my headphones clamped on tight, but it feels like musicians were forced to shift their time and energy (as well as their revenue stream, unfortunately) from touring to recording. For my part, since I wasn't buying tickets or going to clubs, I bought a **lot** more music this year. [Bandcamp Fridays](https://daily.bandcamp.com/features/bandcamp-fridays-2021) made that easier than ever!
+[Like last year](https://detritus-from-a-crowded-mind.brianeck.workers.dev/posts/my-really-big-music-experiment-2019-edition/), I completely failed in my goal to reduce the overall number of albums I heard. I suspect the pandemic played a major role in that - not only did I have more time than ever to keep my headphones clamped on tight, but it feels like musicians were forced to shift their time and energy (as well as their revenue stream, unfortunately) from touring to recording. For my part, since I wasn't buying tickets or going to clubs, I bought a **lot** more music this year. [Bandcamp Fridays](https://daily.bandcamp.com/features/bandcamp-fridays-2021) made that easier than ever!
 
 The percentage of albums that I liked increased since last year (from 5.6% to 6.5%) but is still pretty consistent year-over-year. However, I was less likely to dislike albums this year than in the past, which might imply that I'm mellowing out...but since we know **THAT'S** not happening, I must be getting a little better at finding stuff that meets my tastes and/or filtering out stuff I know I won't like.
 

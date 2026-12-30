@@ -1,9 +1,11 @@
 ---
 title: "My Favorite New Music, April and May 2019"
 pubDatetime: 2019-07-27T12:00:00Z
-description: "Unsurprisingly, the nefarious forces of fulltime employment and nonmusical recreation have combined to delay my writings on music. Thankfully, the wor"
+description: "Unsurprisingly, the nefarious forces of fulltime employment and nonmusical recreation have combined to delay my writings on music."
 tags:
-  - "journal"
+  - "music"
+  - "best-of"
+  - "2019"
 ---
 
 Unsurprisingly, the nefarious forces of fulltime employment and non-musical recreation have combined to delay my writings on music. Thankfully, the world's musicians have not let that deter them from continuing to release great new music!

@@ -1,10 +1,11 @@
 ---
 title: "My Favorite Music of 2018"
 pubDatetime: 2019-01-07T12:00:00Z
-description: "2018 was a bummer of a year in nearly every respect, but thankfully not for music I listened to a TON of new music this year more on that later and fo"
+description: "2018 was a bummer of a year in nearly every respect, but thankfully not for music!"
 tags:
   - "music"
   - "best-of"
+  - "2018"
 ---
 
 2018 was a bummer of a year in nearly every respect, but thankfully not for music! I listened to a TON of new music this year (more on that later) and found plenty to love from old favorites and new crushes alike.

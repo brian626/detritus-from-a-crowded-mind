@@ -1,9 +1,11 @@
 ---
 title: "Best Albums of 2019 (so far!)"
 pubDatetime: 2019-08-13T12:00:00Z
-description: "While it's only August, a few albums have already cemented their place on my annual top20 list, and a bunch of others are shaping up to be solid conte"
+description: "Preview of my favorite albums of 2019"
 tags:
   - "journal"
+  - "2019"
+  - "best-of"
 ---
 
 While it's only August, a few albums have already cemented their place on my annual top-20 list, and a bunch of others are shaping up to be solid contenders. Here's a preview of my faves, in no particular order...

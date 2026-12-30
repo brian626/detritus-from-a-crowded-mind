@@ -1,9 +1,13 @@
 ---
 title: "#MusicAdvent 2018"
 pubDatetime: 2019-01-09T12:00:00Z
-description: "In December of last year, I became aware of the musicadvent hashtag on Facebook. Much like an Advent calendar, the idea was to post something musicrel"
+description: "In December of last year, I became aware of the #musicadvent hashtag on Facebook."
 tags:
-  - "journal"
+  - "music"
+  - "2018"
+  - "advent-of-covers"
+  - "best-of"
+  - "cover-songs-project"
 ---
 
 In December of last year, I became aware of the #musicadvent hashtag on Facebook. Much like an Advent calendar, the idea was to post something music-related every day in December up to Christmas. This year's theme was cover versions, and I _**love**_ me some covers, so I was totally on board.

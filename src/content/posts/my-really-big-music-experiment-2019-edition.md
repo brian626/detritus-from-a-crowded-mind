@@ -1,12 +1,14 @@
 ---
 title: "My Really Big Music Experiment, 2019 Edition"
 pubDatetime: 2020-01-18T12:00:00Z
-description: "After listening to nearly three thousand newlyreleased albums last yearhttps://detritusfromacrowdedmind.wordpress.com/2019/01/10/myreallybigmusicexper"
+description: "Looking back on the music I listened to in 2019"
 tags:
-  - "journal"
+  - "music"
+  - "2019"
+  - "really-big-music-experiment"
 ---
 
-After [listening to nearly three thousand newly-released albums last year](https://detritusfromacrowdedmind.wordpress.com/2019/01/10/my-really-big-music-experiment-of-2018/), I told myself that I'd be way more selective in 2019. My primary reason for cutting back was that I felt I was spending too much time with music I didn't like, and not enough time with the albums I did like, which kind of defeated the purpose!
+After [listening to nearly three thousand newly-released albums last year](https://detritus-from-a-crowded-mind.brianeck.workers.dev/posts/my-really-big-music-experiment-of-2018/), I told myself that I'd be way more selective in 2019. My primary reason for cutting back was that I felt I was spending too much time with music I didn't like, and not enough time with the albums I did like, which kind of defeated the purpose!
 
 So how did I do this year? Strangely, I think I both failed and succeeded. In raw numbers, I utterly failed to be more selective - I'll be at more than 2,700 albums by the time I finish 2019, very nearly the same amount as last year. At the same time, however, I feel like I played a lot of my 2019 favorites almost to death! Perhaps I've gotten faster at identifying albums I don't like, or maybe I logged more hours overall. My Spotify minutes did go up, but not dramatically, so it's hard to say.
 
