@@ -2,7 +2,7 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://astro-paper.pages.dev/",
+    url: "https://detritus-from-a-crowded-mind.brianeck.workers.dev",
     title: "Detritus From a Crowded Mind",
     description: "Brian Eck's blog, mostly about music.",
     author: "Brian Eck",
