@@ -1,7 +1,7 @@
 ---
 title: "2026 Cover Songs Project"
 pubDatetime: 2026-12-30T04:26:36.512Z
-description: ""
+description: "Every December, I do a little thing on Facebook that I call the Advent of Covers, where I post cover songs released in the past year. Here’s a recap of what I shared in 2026."
 tags:
   - "music"
 ---
