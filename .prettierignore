@@ -9,9 +9,11 @@
 !astro.config.ts
 !package.json
 !.prettierrc
-!eslint.config.js
 !README.md
 !.vscode
+
+# Preserve Markdown content formatting.
+/src/content/
 
 # Ignore MDX files
 *.mdx
