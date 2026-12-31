@@ -5,7 +5,7 @@ import { getCollection } from 'astro:content';
 export const GET: APIRoute = async (context) => {
   const siteUrl = (context.site?.toString() ?? 'https://example.com').replace(/\/+$/, '');
   const feedUrl = `${siteUrl}/rss.xml`;
-  const posts = await getCollection('blog');
+  const posts = await getCollection('posts');
 
   return rss({
     title: 'Detritus from a Crowded Mind',
@@ -21,9 +21,9 @@ export const GET: APIRoute = async (context) => {
     },
     items: posts.map((post) => ({
       title: post.data.title,
-      pubDate: post.data.pubDate,
+      pubDate: post.data.pubDatetime,
       description: post.data.description,
-      link: `${siteUrl}/blog/${post.slug}/`,
+      link: `${siteUrl}/blog/${post.id}/`,
     })),
   });
 };
