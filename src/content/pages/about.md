@@ -10,16 +10,14 @@ I've brought over a lot of older content from other platforms, and will slowly b
 
 Also, the F key on this laptop isn't working well.
 
-
 ## Tech Stack
 
 This blog uses free and open-source software where possible. In 2027 that includes the following:
 
-* Markdown - a lightweight text markup language
-* [Astro](https://github.com/withastro/astro) - a framework for content-driven websites
-* [GitHub](https://github.com/) - source code management
-* [Cloudflare Pages](https://www.cloudflare.com/products/pages/) - deployment and hosting
-
+- Markdown - a lightweight text markup language
+- [Astro](https://github.com/withastro/astro) - a framework for content-driven websites
+- [GitHub](https://github.com/) - source code management
+- [Cloudflare Pages](https://www.cloudflare.com/products/pages/) - deployment and hosting
 
 ## AI Usage
 

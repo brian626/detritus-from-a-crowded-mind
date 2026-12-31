@@ -18,53 +18,53 @@ What were your favorite albums of the year? Thanks for reading and rock on!
 
 1. [Slift - Ilion](https://slift.bandcamp.com/album/ilion)
 
-3. [Hashtronaut - No Return](https://wearehashtronauts.bandcamp.com/album/no-return)
+2. [Hashtronaut - No Return](https://wearehashtronauts.bandcamp.com/album/no-return)
 
-5. [Folly Group - Down There!](https://follygroup.bandcamp.com/album/down-there)
+3. [Folly Group - Down There!](https://follygroup.bandcamp.com/album/down-there)
 
-7. [Lungburner - Embers](https://lungburner.bandcamp.com/album/embers)
+4. [Lungburner - Embers](https://lungburner.bandcamp.com/album/embers)
 
-9. [Porcelain - Porcelain](https://porcelainatx.bandcamp.com/album/s-t)
+5. [Porcelain - Porcelain](https://porcelainatx.bandcamp.com/album/s-t)
 
-11. [Misleading - Face The Psych](https://heavymisleading.bandcamp.com/album/face-the-psych)
+6. [Misleading - Face The Psych](https://heavymisleading.bandcamp.com/album/face-the-psych)
 
-13. [Traveler - Prequel to Madness](https://travelermetal.bandcamp.com/album/prequel-to-madness-2)
+7. [Traveler - Prequel to Madness](https://travelermetal.bandcamp.com/album/prequel-to-madness-2)
 
-15. [Judas Priest - Invincible Shield](https://open.spotify.com/album/0SgF4c7VeFBoATEdpTvgG8?si=HJ_ALlzXS3WZCA-4pv1irw)
+8. [Judas Priest - Invincible Shield](https://open.spotify.com/album/0SgF4c7VeFBoATEdpTvgG8?si=HJ_ALlzXS3WZCA-4pv1irw)
 
-17. [Early Moods - A Sinners Past](https://earlymoods.bandcamp.com/album/a-sinners-past)
+9. [Early Moods - A Sinners Past](https://earlymoods.bandcamp.com/album/a-sinners-past)
 
-19. [Daevar - Amber Eyes](https://thelastingdoserecords.bandcamp.com/album/amber-eyes)
+10. [Daevar - Amber Eyes](https://thelastingdoserecords.bandcamp.com/album/amber-eyes)
 
-21. [Whores - War.](https://whores.bandcamp.com/album/war)
+11. [Whores - War.](https://whores.bandcamp.com/album/war)
 
-23. [Haunted - Stare at Nothing](https://ripplemusic.bandcamp.com/album/stare-at-nothing)
+12. [Haunted - Stare at Nothing](https://ripplemusic.bandcamp.com/album/stare-at-nothing)
 
-25. [Bongripper - Empty](https://bongripper.bandcamp.com/album/empty)
+13. [Bongripper - Empty](https://bongripper.bandcamp.com/album/empty)
 
-27. [High on Fire - Cometh the Storm](https://highonfire.bandcamp.com/album/cometh-the-storm)
+14. [High on Fire - Cometh the Storm](https://highonfire.bandcamp.com/album/cometh-the-storm)
 
-29. [Juke Cove - Tempest](https://jukecove.bandcamp.com/album/tempest)
+15. [Juke Cove - Tempest](https://jukecove.bandcamp.com/album/tempest)
 
-31. [Habibi - Dreamachine](https://habibitheband.bandcamp.com/album/dreamachine)
+16. [Habibi - Dreamachine](https://habibitheband.bandcamp.com/album/dreamachine)
 
-33. [Thou - Umbilical](https://thou.bandcamp.com/album/umbilical)
+17. [Thou - Umbilical](https://thou.bandcamp.com/album/umbilical)
 
-35. [Spectral Wound - Songs of Blood and Mire](https://spectralwound.bandcamp.com/album/songs-of-blood-and-mire)
+18. [Spectral Wound - Songs of Blood and Mire](https://spectralwound.bandcamp.com/album/songs-of-blood-and-mire)
 
-37. [Black Spell - Into Darkness](https://blackspell1.bandcamp.com/album/into-darkness)
+19. [Black Spell - Into Darkness](https://blackspell1.bandcamp.com/album/into-darkness)
 
-39. [Causa Sui - From the Source](https://open.spotify.com/album/0Bsb6mx8hkXVNSOxio4yji?si=v5WBcfC-SbOEaZXPTJUouQ)
+20. [Causa Sui - From the Source](https://open.spotify.com/album/0Bsb6mx8hkXVNSOxio4yji?si=v5WBcfC-SbOEaZXPTJUouQ)
 
-41. [Slomosa - Tundra Rock](https://slomosa1.bandcamp.com/album/tundra-rock)
+21. [Slomosa - Tundra Rock](https://slomosa1.bandcamp.com/album/tundra-rock)
 
-43. [Emu - Emu](https://emurocknroll.bandcamp.com/album/emu)
+22. [Emu - Emu](https://emurocknroll.bandcamp.com/album/emu)
 
-45. [Apodemus - Monotone](https://apodemus.bandcamp.com/album/monotone)
+23. [Apodemus - Monotone](https://apodemus.bandcamp.com/album/monotone)
 
-47. [Heavy Trip - Liquid Planet](https://heavytripdudes.bandcamp.com/album/liquid-planet-2)
+24. [Heavy Trip - Liquid Planet](https://heavytripdudes.bandcamp.com/album/liquid-planet-2)
 
-49. [Amon Acid - Submerging](https://amonacid.bandcamp.com/album/submerging)
+25. [Amon Acid - Submerging](https://amonacid.bandcamp.com/album/submerging)
 
 **The Best of the Rest**
 

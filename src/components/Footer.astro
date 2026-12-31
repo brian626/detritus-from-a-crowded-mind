@@ -1,6 +1,6 @@
 ---
 const siteOrigin = Astro.site
-  ? Astro.site.toString().replace(/\/+$/, '')
+  ? Astro.site.toString().replace(/\/+$/, "")
   : Astro.url.origin;
 const canonicalUrl = new URL(Astro.url.pathname, `${siteOrigin}/`).toString();
 const year = new Date().getFullYear();
@@ -8,8 +8,7 @@ const year = new Date().getFullYear();
 
 <footer>
   <p>
-    <a href={canonicalUrl}>Canonical link</a> ·
-    Written posts licensed under
+    <a href={canonicalUrl}>Canonical link</a> · Written posts licensed under
     <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">
       CC BY 4.0
     </a>

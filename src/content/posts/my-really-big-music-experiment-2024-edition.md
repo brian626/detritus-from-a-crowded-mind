@@ -9,9 +9,10 @@ tags:
 ---
 
 Hey everybody! Thanks for tuning in for my latest ramblings about music. For those of you joining for the first time, I've been on a mission since 2018 to expose my ears to as much new music as possible, for a couple of reasons:
-1) I love seeing live music in small venues, so I need to keep discovering new bands before they blow up.
-2) I want to fend off the common trend of feeling that the music of one's youth was the only good music.
-3) [It might just help keep me young](https://medium.com/illumination/forever-young-how-music-can-slow-ageing-f2c833262f74)!
+
+1. I love seeing live music in small venues, so I need to keep discovering new bands before they blow up.
+2. I want to fend off the common trend of feeling that the music of one's youth was the only good music.
+3. [It might just help keep me young](https://medium.com/illumination/forever-young-how-music-can-slow-ageing-f2c833262f74)!
 
 Whatever the rationale is, I auditioned nearly 2400 EPs, LPs, and live recordings this past year, bringing my seven-year total to **_over 18,000_**. Year-over-year I heard a bit more than in 2023 or 2022, but still way down from the nearly 3000 I was averaging before then.
 

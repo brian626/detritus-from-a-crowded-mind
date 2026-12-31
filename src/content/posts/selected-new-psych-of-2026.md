@@ -75,6 +75,7 @@ Prolific composer from Barbados
 ## Collectives / Projects
 
 ### Dos Brujos
+
 Two dudes who release consistently interesting jams. Kind of amazes me that they're able to collaborate/improv while living in different countries!
 
 **Dos Brujos - Arta** ([Bandcamp](https://dosbrujos.bandcamp.com/album/arta))
@@ -82,6 +83,7 @@ Two dudes who release consistently interesting jams. Kind of amazes me that they
 **Dos Brujos - Ashavan** ([Bandcamp](https://dosbrujos.bandcamp.com/album/ashavan))
 
 ### Psychedelic Source Records
+
 Hungarian collective with a zillion great improv releases. What is in the water over there?!?
 
 **psychedelic source records - As Mages Come and Pass** ([Bandcamp](https://psychedelicsourcerecords.bandcamp.com/album/as-mages-come-and-pass-a-100th-turning-point-release))

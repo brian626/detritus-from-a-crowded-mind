@@ -18,5 +18,4 @@ New solution: rip all my CDs to digital music files. I briefly considering hirin
 - Lossless compression (i.e. [FLAC](http://flac.sourceforge.net/)): This is an intriguing compromise; it would preserve the future-proof quality of WAV, but not eat up so much disk space. Unfortunately, the device support just isn't there, so I'd be converting to WAV and then to mp3 every time I wanted to play something. I have a sneaking suspicion that I'll regret this decision eventually, however.
 - Lossy compression (i.e. mp3): This is what I ended up with; at high bitrates ([lame](http://lame.sourceforge.net/) --alt-preset extreme originally, -V0 currently) I can't hear any artifacts in my usual playback environments (iPod over headphones or in the car, Tivo through my stereo at home) and the disk space requirements are fairly modest. The downside is that when (not if, but when) mp3 is surpassed by a better format, I'll be staring a re-rip in the face.
 
-
 More about the tools and techniques I've developed to streamline the mp3 creation process in another post...

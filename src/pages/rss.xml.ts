@@ -1,25 +1,28 @@
-import rss from '@astrojs/rss';
-import type { APIRoute } from 'astro';
-import { getCollection } from 'astro:content';
+import rss from "@astrojs/rss";
+import type { APIRoute } from "astro";
+import { getCollection } from "astro:content";
 
-export const GET: APIRoute = async (context) => {
-  const siteUrl = (context.site?.toString() ?? 'https://example.com').replace(/\/+$/, '');
+export const GET: APIRoute = async context => {
+  const siteUrl = (context.site?.toString() ?? "https://example.com").replace(
+    /\/+$/,
+    ""
+  );
   const feedUrl = `${siteUrl}/rss.xml`;
-  const posts = await getCollection('posts');
+  const posts = await getCollection("posts");
 
   return rss({
-    title: 'Detritus from a Crowded Mind',
-    description: 'Essays and notes.',
+    title: "Detritus from a Crowded Mind",
+    description: "Essays and notes.",
     site: siteUrl,
     customData: [
       `<language>en-us</language>`,
       `<copyright>Posts licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Canonical origin: ${siteUrl}/</copyright>`,
       `<atom:link href="${feedUrl}" rel="self" type="application/rss+xml" />`,
-    ].join(''),
+    ].join(""),
     xmlns: {
-      atom: 'http://www.w3.org/2005/Atom',
+      atom: "http://www.w3.org/2005/Atom",
     },
-    items: posts.map((post) => ({
+    items: posts.map(post => ({
       title: post.data.title,
       pubDate: post.data.pubDatetime,
       description: post.data.description,

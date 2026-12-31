@@ -181,6 +181,6 @@ Merry Christmas, Happy Hanukah, Happy Kwanzaa, Happy Festivus, etc. to all! Let'
 - Poppy covering "Metal" by Gary Numan
 - Kobra and the Lotus covering "The Chain" by Fleetwood Mac
 - Jack White covering "Pablo Picasso" by Jonathan Richman
-Louis Bertignac covering "Chaque Mot ('Every Breath You Take')" - by The Police
+  Louis Bertignac covering "Chaque Mot ('Every Breath You Take')" - by The Police
 - Of Mice & Men covering "Money" by Pink Floyd
 - Frayle covering "Wandering Star" by Portishead

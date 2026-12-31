@@ -12,6 +12,7 @@ tags:
 It's that time of year again, besties! Time to reflect on another trip around the sun and all the amazing music that's been released. Out of the over 2,000 albums I heard this year, here are the 196 that I really enjoyed. I've written a few words about my top 10 albums below.
 
 ## **LPs**
+
 [Outer Head - Delirium](https://outerhead.bandcamp.com/album/delirium)\
 This is most or all of the same folks as Amon Acid, whose 2022 album [Cosmogony](https://amonacid.bandcamp.com/album/cosmogony) I loved. There's not a ton of difference between Amon Acid and Outer Head, but when the music is this good, who cares? Heavy psych, stoner, doom...pushes ALL my buttons.
 
@@ -54,6 +55,7 @@ Another crusher from these Swedish spacey, sludgy doomsters. I bet they're fanta
 [Yawning Man - Long Walk Of The Navajo](https://heavypsychsoundsrecords.bandcamp.com/album/yawning-man-long-walk-of-the-navajo)\
 
 ## **EPs**
+
 [Chat Pile & Nerver - Brothers in Christ](https://chatpile.bandcamp.com/album/brothers-in-christ)\
 [Mclusky - The Unpopular Parts of a Pig](https://mcluskymclusky.bandcamp.com/album/unpopular-parts-of-a-pig-the-digger-you-deep)\
 [ST​Ö​NER - Boogie To Baja](https://heavypsychsoundsrecords.bandcamp.com/album/st-ner-boogie-to-baja)\
@@ -61,6 +63,7 @@ Another crusher from these Swedish spacey, sludgy doomsters. I bet they're fanta
 [Ufomammut - Crookhead](https://ufomammut.bandcamp.com/album/crookhead-ep)\
 
 ## **Singles**
+
 [Monolord - It's All The Same](https://monolord.bandcamp.com/album/its-all-the-same)\
 [Motorik Road Trip - Arch / Future Primate](https://motorikroadtrip.bandcamp.com/album/arch-future-primate-2)\
 [Motorik Road Trip - Champa Moon / Astral GTX](https://motorikroadtrip.bandcamp.com/album/champa-moon-astral-gtx)\
@@ -70,6 +73,7 @@ Another crusher from these Swedish spacey, sludgy doomsters. I bet they're fanta
 [The Drolls - "Kick Out The Jammies​/​I Am a Data Scientist"](https://thedrolls.bandcamp.com/album/kick-out-the-jammies-i-am-a-data-scientist)
 
 ## **Live**
+
 [ECSTATIC VISION - Live At Dunajam](https://heavypsychsoundsrecords.bandcamp.com/album/ecstatic-vision-live-at-dunajam)\
 [HIBUSHIBIRE秘部痺れ - Official Live Bootleg vol​​​,​​​9](https://hibushibire.bandcamp.com/album/official-live-bootleg-vol-9)\
 [Messa - Live at Roadburn](https://messaproject.bandcamp.com/album/live-at-roadburn)\
@@ -77,6 +81,7 @@ Another crusher from these Swedish spacey, sludgy doomsters. I bet they're fanta
 [The Feelies - Some Kinda Love: Performing The Music Of The Velvet Underground](https://thefeelies.bandcamp.com/album/some-kinda-love-performing-the-music-of-the-velvet-underground)
 
 ## **Honorable Mentions**
+
 - :nepaal - live at g​ó​lya
 - :nepaal - Protoaeolianism
 - 3Demons - Live Bootleg

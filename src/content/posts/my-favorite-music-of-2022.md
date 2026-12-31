@@ -18,25 +18,25 @@ A few interesting(?) statistics...
 
 - The bands are from 30 different countries
 
-    - USA: 88
+  - USA: 88
 
-    - UK: 14
+  - UK: 14
 
-    - Canada, Mexico: 11 each
+  - Canada, Mexico: 11 each
 
-    - Italy: 10
+  - Italy: 10
 
-    - France, Germany: 8
+  - France, Germany: 8
 
-    - Argentina, Finland: 6
+  - Argentina, Finland: 6
 
-    - Hungary, Poland, Sweden: 4
+  - Hungary, Poland, Sweden: 4
 
-    - Australia, Brazil, The Netherlands, Russia, Spain: 3
+  - Australia, Brazil, The Netherlands, Russia, Spain: 3
 
-    - Austria, Japan, Norway, Ukraine: 2
+  - Austria, Japan, Norway, Ukraine: 2
 
-    - Chile, Denmark, Estonia, Indonesia, Jamaica, Malaysia, Mongolia, Portugal, Thailand: 1
+  - Chile, Denmark, Estonia, Indonesia, Jamaica, Malaysia, Mongolia, Portugal, Thailand: 1
 
 Now, onto the music!
 

@@ -11,6 +11,7 @@ tags:
 For now, here's an unsorted, unranked, and unlinked list of everything I liked this year. Most everything can (and should!) be found on Bandcamp. However, since you STILL can't create Bandcamp playlists, I'll post a Sp\*tify link soon...
 
 ## **LPs**
+
 - Sonic Demon - Vendetta
 - King Weed - Let There Be Weed
 - Dread Sovereign - Alchemical Warfare
@@ -143,6 +144,7 @@ For now, here's an unsorted, unranked, and unlinked list of everything I liked t
 - Demonio - Electric Voodoo
 
 ## **EPs**
+
 - Emma Ruth Rundle & Thou - The Helm Of Sorrow
 - Moon - On the other Side of Daylight
 - Dopelord - Reality Dagger
@@ -185,6 +187,7 @@ For now, here's an unsorted, unranked, and unlinked list of everything I liked t
 - Ascia - volume II
 
 ## **Singles**
+
 - Monolord - "I'm Staying Home"
 - Swansea Sound - "Indies Of The World"
 - Dos Brujos - "1901"
@@ -208,6 +211,7 @@ For now, here's an unsorted, unranked, and unlinked list of everything I liked t
 - Tony Iommi - "Scent of Dark"
 
 ## **Live Recordings, Demos, Reissues, etc.**
+
 - Beastmaker - Who Is This? (Collection of Demos)
 - Unsane - Improvised Munitions & Demo
 - Cable Ties - Live at the Scrap Museum
