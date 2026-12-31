@@ -52,7 +52,7 @@ Another crusher from these Swedish spacey, sludgy doomsters. I bet they're fanta
 [Margarita Witch Cult - Margarita Witch Cult](https://heavypsychsoundsrecords.bandcamp.com/album/margarita-witch-cult-margarita-witch-cult)\
 [Medicine Horse - Medicine Horse](https://medicinehorse.bandcamp.com/album/medicine-horse)\
 [Wizard Master - Ablanathanalba](https://evrecords.bandcamp.com/album/wizard-master-ablanathanalba)\
-[Yawning Man - Long Walk Of The Navajo](https://heavypsychsoundsrecords.bandcamp.com/album/yawning-man-long-walk-of-the-navajo)\
+[Yawning Man - Long Walk Of The Navajo](https://heavypsychsoundsrecords.bandcamp.com/album/yawning-man-long-walk-of-the-navajo)
 
 ## **EPs**
 
@@ -60,7 +60,7 @@ Another crusher from these Swedish spacey, sludgy doomsters. I bet they're fanta
 [Mclusky - The Unpopular Parts of a Pig](https://mcluskymclusky.bandcamp.com/album/unpopular-parts-of-a-pig-the-digger-you-deep)\
 [ST​Ö​NER - Boogie To Baja](https://heavypsychsoundsrecords.bandcamp.com/album/st-ner-boogie-to-baja)\
 [Swamp Fire - Invasive Species - part I](https://swampfirenl.bandcamp.com/album/invasive-species-part-i), [Invasive Species - part II](https://swampfirenl.bandcamp.com/album/invasive-species-part-ii)\
-[Ufomammut - Crookhead](https://ufomammut.bandcamp.com/album/crookhead-ep)\
+[Ufomammut - Crookhead](https://ufomammut.bandcamp.com/album/crookhead-ep)
 
 ## **Singles**
 
