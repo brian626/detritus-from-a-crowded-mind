@@ -17,18 +17,18 @@ Now for the stats...I listened to 98 albums in January, of which I liked 13. On 
 
 The 13 albums I've liked so far this year are as follows:
 
-[Yatra - Death Ritual](https://grimoirerecords.bandcamp.com/album/death-ritual)
-[John Garcia - John Garcia and the Band of Gold](https://johngarcia.bandcamp.com/album/john-garcia-and-the-band-of-gold)
-[Mount Saturn - Kiss the Ring](https://mountsaturn.bandcamp.com/album/kiss-the-ring-ep)
-[Weird Tales - Hell services cost a Lot](https://weird.bandcamp.com/album/hell-services-cost-a-lot)
-[Public Service - I’m Gonna Kill That Man](https://publicservice.bandcamp.com/album/im-gonna-kill-that-man)
-[Gauche - "Conspiracy Theories"](https://g-a-u-c-h-e.bandcamp.com/album/conspiracy-theories)
-[Carrion Mother - Nothing Remains](https://ordomcm.bandcamp.com/album/carrion-mother-nothing-remains)
-[Inner Altar - Vol. III](https://inneraltar.bandcamp.com/album/vol-iii)
-[Haunt - Mosaic Vision](https://hauntthenation.bandcamp.com/album/mosaic-vision)
-[DREAM NAILS - Take Up Space!](https://dreamnails.bandcamp.com/album/take-up-space)
-[Helevorn - Aamamata](https://helevorn.bandcamp.com/album/aamamata)
-[Wulfhound - EP](https://wulfhound.bandcamp.com/album/ep)
-[Judiciary - Surface Noise](https://judiciarytx.bandcamp.com/album/surface-noise)
+[Yatra - Death Ritual](https://grimoirerecords.bandcamp.com/album/death-ritual)\
+[John Garcia - John Garcia and the Band of Gold](https://johngarcia.bandcamp.com/album/john-garcia-and-the-band-of-gold)\
+[Mount Saturn - Kiss the Ring](https://mountsaturn.bandcamp.com/album/kiss-the-ring-ep)\
+[Weird Tales - Hell services cost a Lot](https://weird.bandcamp.com/album/hell-services-cost-a-lot)\
+[Public Service - I’m Gonna Kill That Man](https://publicservice.bandcamp.com/album/im-gonna-kill-that-man)\
+[Gauche - "Conspiracy Theories"](https://g-a-u-c-h-e.bandcamp.com/album/conspiracy-theories)\
+[Carrion Mother - Nothing Remains](https://ordomcm.bandcamp.com/album/carrion-mother-nothing-remains)\
+[Inner Altar - Vol. III](https://inneraltar.bandcamp.com/album/vol-iii)\
+[Haunt - Mosaic Vision](https://hauntthenation.bandcamp.com/album/mosaic-vision)\
+[DREAM NAILS - Take Up Space!](https://dreamnails.bandcamp.com/album/take-up-space)\
+[Helevorn - Aamamata](https://helevorn.bandcamp.com/album/aamamata)\
+[Wulfhound - EP](https://wulfhound.bandcamp.com/album/ep)\
+[Judiciary - Surface Noise](https://judiciarytx.bandcamp.com/album/surface-noise)\
 
 Mostly new to me, except Haunt and John Garcia. Hope the rest of 2019 keeps rocking and rolling!

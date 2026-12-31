@@ -172,4 +172,15 @@ Merry Christmas, Happy Hanukah, Happy Kwanzaa, Happy Festivus, etc. to all! Let'
 
 ## Covers I didn't end up using for #musicadvent 2018
 
-King Princess covering "Femme Fatale" by The Velvet Underground Bad Wolves covering "Zombie" by Cranberries Emil & Dariel covering "Chop Suey!" by System of a Down J. Fla covering "What I've Done" by Linkin Park Jade Bird covering "Walk Like an Egyptian" by The Bangles Ty Segall covering "Low Rider" by War Poppy covering "Metal" by Gary Numan Kobra and the Lotus covering "The Chain" by Fleetwood Mac Jack White covering "Pablo Picasso" by Jonathan Richman Louis Bertignac covering "Chaque Mot ('Every Breath You Take')" by The Police Of Mice & Men covering "Money" by Pink Floyd Frayle covering "Wandering Star" by Portishead
+- King Princess covering "Femme Fatale" by The Velvet Underground
+- Bad Wolves covering "Zombie" by Cranberries
+- Emil & Dariel covering "Chop Suey!" by System of a Down
+- J. Fla covering "What I've Done" by Linkin Park
+- Jade Bird covering "Walk Like an Egyptian" by The Bangles
+- Ty Segall covering "Low Rider" by War
+- Poppy covering "Metal" by Gary Numan
+- Kobra and the Lotus covering "The Chain" by Fleetwood Mac
+- Jack White covering "Pablo Picasso" by Jonathan Richman
+Louis Bertignac covering "Chaque Mot ('Every Breath You Take')" - by The Police
+- Of Mice & Men covering "Money" by Pink Floyd
+- Frayle covering "Wandering Star" by Portishead

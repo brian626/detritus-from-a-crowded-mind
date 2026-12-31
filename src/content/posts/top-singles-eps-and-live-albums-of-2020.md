@@ -40,32 +40,32 @@ Seems unlikely that I'd enjoy a live album from a band I didn't already like, so
 
 ## Top Ten EPs
 
-[Rafael Denardi - Two Handfuls of Rock](https://rdenardi.bandcamp.com/album/two-handfuls-of-rock)
+[Rafael Denardi - Two Handfuls of Rock](https://rdenardi.bandcamp.com/album/two-handfuls-of-rock)\
 Brazilian one-man band gives us six smokin' tracks of '70s rock with modern attitude. "[Slowly Losing my Shit](https://rdenardi.bandcamp.com/track/slowly-losing-my-shit)" is an absolute banger!
 
-[Orbiter - The Deluge](https://orbiterconnection.bandcamp.com/album/the-deluge)
+[Orbiter - The Deluge](https://orbiterconnection.bandcamp.com/album/the-deluge)\
 Couldn't have said it better myself: "Bone-crushing Sabbath-worshipping riffs meet otherwordly psychedelia and soaring vocals in this debut EP by Finnish doomers Orbiter."
 
-[Sleeping Village - Holy Water](https://sleepingvillageband.bandcamp.com/album/holy-water)
+[Sleeping Village - Holy Water](https://sleepingvillageband.bandcamp.com/album/holy-water)\
 With a name like "Sleeping Village", you might guess that these dudes like Black Sabbath. You'd be correct.
 
-[Jeanines - Things Change](https://wiaiwya.bandcamp.com/album/things-change)
+[Jeanines - Things Change](https://wiaiwya.bandcamp.com/album/things-change)\
 Jeanine's self-titled album last year was pretty great, but these four tracks are pure indie pop bliss. They also had a great contribution to [the Galaxie 500 covers project](https://www.20-20-20.com/twentysongs2020) from the summer.
 
-[World Be Free - One Time For Unity](https://worldbefree.bandcamp.com/album/one-time-for-unity)
+[World Be Free - One Time For Unity](https://worldbefree.bandcamp.com/album/one-time-for-unity)\
 Hardcore stalwarts give us retro but fresh-sounding songs. Time for a circle pit!
 
-[Positioner - Unsteady Hands](https://thrillmerecords.bandcamp.com/album/unsteady-hands-ep)
+[Positioner - Unsteady Hands](https://thrillmerecords.bandcamp.com/album/unsteady-hands-ep)\
 This seems like it should be too poppy and proggy for me, but it's infectious (in a good way...)
 
-[Seum - Summer of Seum](https://seumtheband.bandcamp.com/album/summer-of-seum)
+[Seum - Summer of Seum](https://seumtheband.bandcamp.com/album/summer-of-seum)\
 Raw, doomy sludge with French lyrics and no guitar.
 
-[The White Swan - Nocturnal Transmission](https://thewhiteswan.bandcamp.com/album/nocturnal-transmission)
+[The White Swan - Nocturnal Transmission](https://thewhiteswan.bandcamp.com/album/nocturnal-transmission)\
 I bet you never expected to hear [a heavy Tracy Bonham cover](https://thewhiteswan.bandcamp.com/track/tell-it-to-the-sky), did you? Me neither, but it's pretty great - and the other three songs are similarly droney and doomy with ethereal vocals.
 
-[Looprider - Inside The Ouroboros](https://looprider.bandcamp.com/album/inside-the-ouroboros)
+[Looprider - Inside The Ouroboros](https://looprider.bandcamp.com/album/inside-the-ouroboros)\
 These three tracks are outtakes from last year's excellent [Ouroboros](https://looprider.bandcamp.com/album/ouroboros) and continue the Japanese trio's Boris worship.
 
-[Comacozer](https://comacozer.bandcamp.com/album/here-and-beyond-split-lp) / [Vinnum Sabbathi](https://vinnumsabbathi.bandcamp.com/album/here-beyond-split-w-comacozer) - Here and Beyond
+[Comacozer](https://comacozer.bandcamp.com/album/here-and-beyond-split-lp) / [Vinnum Sabbathi](https://vinnumsabbathi.bandcamp.com/album/here-beyond-split-w-comacozer) - Here and Beyond\
 Australia's Comacozer present a massive nineteen minute psych composition on side A, while Mexico's Vinnum Sabbathi offer up two shorter but no less heavy tracks on the flip side.

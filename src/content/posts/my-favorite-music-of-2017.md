@@ -12,7 +12,7 @@ Jumping in the wayback machine, here were my favorite albums of 2017 (in alphabe
 
 I've had the great pleasure of seeing Elder, The Feelies, Monolord, and Priests perform live in the last year or so. Super psyched about Elder and Monolord playing [DesertFest NYC](https://www.desertfest.nyc/) in April along with Windhand, the Skull, and others!!
 
-**Top 10**
+## **Top 10**
 
 [Elder - Reflections Of A Floating World](https://beholdtheelder.bandcamp.com/album/reflections-of-a-floating-world)
 
@@ -36,7 +36,7 @@ I've had the great pleasure of seeing Elder, The Feelies, Monolord, and Priests 
 
  
 
-**Honorable Mentions**
+## **Honorable Mentions**
 
 [The Mountain Goats - Goths](https://themountaingoats.bandcamp.com/album/goths)
 

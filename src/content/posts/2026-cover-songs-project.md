@@ -54,48 +54,26 @@ Every December, I do a little thing on Facebook that I call the Advent of Covers
 
 **And some others that didn't make it into the Advent calendar...**
 
-SPRINTS - Deceptacon (Le Tigre)
-
-Borracho - Fang (Spirit Caravan)
-
-Borracho - Keep on Shoveling (Foghound)
-
-Borracho - Twenty Nine (Karma to Burn)
-
-Borracho - Damyata (The Hidden Hand)
-
-Borracho - A Heart Without a Home (The Hellacopters)
-
--(16)- - Nausea (X)
-
--(16)- - Bloodstains (Agent Orange)
-
-Green Sun Cult - Saturnino Hirugarrena (Fu Manchu)
-
-Jen Pop - Dilaudid (Mountain Goats)
-
-Jen Pop - The Idiots Are Taking Over (NOFX)
-
-Jen Pop - Halloween (Misfits)
-
-Imaginary Icons - No Love Lost (Joy Division)
-
-Mastodon - Supernaut (Black Sabbath)
-
-Angry Snowmans - Fuzzy Red Hat (Return of the Rat by the Wipers)
-
-Angry Snowmans - Fruitcakes (Bloodstains by Agent Orange)
-
-Angry Snowmans - North Pole Life (O.C. Life by D.I.)
-
-Angry Snowmans - Loading The Sleigh (Home of the Brave by Naked Raygun)
-
-Angry Snowmans - Jingle All The Way (Everything Turns Grey by Agent Orange)
-
-Orcutt Shelley Miller - A Man Needs a Maid (Neil Young)
-
-Alfredo Felitte -  Tributo a Kyuss
-
-V/A - Iron Man’s Anthem: A Tribute to Ozzy Osbourne
-
-V/A - Cathedral of Smoke: A Tribute to SLEEP
+- SPRINTS - Deceptacon (Le Tigre)
+- Borracho - Fang (Spirit Caravan)
+- Borracho - Keep on Shoveling (Foghound)
+- Borracho - Twenty Nine (Karma to Burn)
+- Borracho - Damyata (The Hidden Hand)
+- Borracho - A Heart Without a Home (The Hellacopters)
+- -(16)- - Nausea (X)
+- -(16)- - Bloodstains (Agent Orange)
+- Green Sun Cult - Saturnino Hirugarrena (Fu Manchu)
+- Jen Pop - Dilaudid (Mountain Goats)
+- Jen Pop - The Idiots Are Taking Over (NOFX)
+- Jen Pop - Halloween (Misfits)
+- Imaginary Icons - No Love Lost (Joy Division)
+- Mastodon - Supernaut (Black Sabbath)
+- Angry Snowmans - Fuzzy Red Hat (Return of the Rat by the Wipers)
+- Angry Snowmans - Fruitcakes (Bloodstains by Agent Orange)
+- Angry Snowmans - North Pole Life (O.C. Life by D.I.)
+- Angry Snowmans - Loading The Sleigh (Home of the Brave by Naked Raygun)
+- Angry Snowmans - Jingle All The Way (Everything Turns Grey by Agent Orange)
+- Orcutt Shelley Miller - A Man Needs a Maid (Neil Young)
+- Alfredo Felitte -  Tributo a Kyuss
+- V/A - Iron Man’s Anthem: A Tribute to Ozzy Osbourne
+- V/A - Cathedral of Smoke: A Tribute to SLEEP
