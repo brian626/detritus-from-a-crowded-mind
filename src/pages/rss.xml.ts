@@ -1,6 +1,7 @@
 import rss from "@astrojs/rss";
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
+import { postFilter } from "@/utils/postFilter";
 
 export const GET: APIRoute = async context => {
   const siteUrl = (context.site?.toString() ?? "https://example.com").replace(
@@ -8,7 +9,7 @@ export const GET: APIRoute = async context => {
     ""
   );
   const feedUrl = `${siteUrl}/rss.xml`;
-  const posts = await getCollection("posts");
+  const posts = (await getCollection("posts")).filter(postFilter);
 
   return rss({
     title: "Detritus from a Crowded Mind",
