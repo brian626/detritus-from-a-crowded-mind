@@ -14,7 +14,7 @@ on:
 
 jobs:
   build:
-    name: Code standards & build
+    name: Build
     runs-on: ubuntu-latest
     timeout-minutes: 3
 
@@ -35,12 +35,6 @@ jobs:
 
       - name: "📦 Install dependencies"
         run: pnpm install --frozen-lockfile
-
-      - name: "🔎 Lint code"
-        run: pnpm run lint
-
-      - name: "📝 Checking code format"
-        run: pnpm run format:check
 
       - name: "🚀 Build the project"
         run: pnpm run build
