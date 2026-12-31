@@ -1,7 +1,7 @@
 ---
 title: 'Implementing "Click to show contact info" in Ruby on Rails'
 pubDatetime: 2015-03-06T12:00:00Z
-description: 'I''ve been looking at Craigslist a lot lately, and one cool feature they have is the "Click to show contact info" functionality that hides email addres'
+description: "One way to implement click-to-show in Rails"
 tags:
   - "coding"
   - "click-to-show"

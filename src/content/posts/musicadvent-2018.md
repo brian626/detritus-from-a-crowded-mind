@@ -1,9 +1,13 @@
 ---
 title: "#MusicAdvent 2018"
 pubDatetime: 2019-01-09T12:00:00Z
-description: "In December of last year, I became aware of the musicadvent hashtag on Facebook. Much like an Advent calendar, the idea was to post something musicrel"
+description: "In December of last year, I became aware of the #musicadvent hashtag on Facebook."
 tags:
-  - "journal"
+  - "music"
+  - "2018"
+  - "advent-of-covers"
+  - "best-of"
+  - "cover-songs-project"
 ---
 
 In December of last year, I became aware of the #musicadvent hashtag on Facebook. Much like an Advent calendar, the idea was to post something music-related every day in December up to Christmas. This year's theme was cover versions, and I _**love**_ me some covers, so I was totally on board.
@@ -168,4 +172,15 @@ Merry Christmas, Happy Hanukah, Happy Kwanzaa, Happy Festivus, etc. to all! Let'
 
 ## Covers I didn't end up using for #musicadvent 2018
 
-King Princess covering "Femme Fatale" by The Velvet Underground Bad Wolves covering "Zombie" by Cranberries Emil & Dariel covering "Chop Suey!" by System of a Down J. Fla covering "What I've Done" by Linkin Park Jade Bird covering "Walk Like an Egyptian" by The Bangles Ty Segall covering "Low Rider" by War Poppy covering "Metal" by Gary Numan Kobra and the Lotus covering "The Chain" by Fleetwood Mac Jack White covering "Pablo Picasso" by Jonathan Richman Louis Bertignac covering "Chaque Mot ('Every Breath You Take')" by The Police Of Mice & Men covering "Money" by Pink Floyd Frayle covering "Wandering Star" by Portishead
+- King Princess covering "Femme Fatale" by The Velvet Underground
+- Bad Wolves covering "Zombie" by Cranberries
+- Emil & Dariel covering "Chop Suey!" by System of a Down
+- J. Fla covering "What I've Done" by Linkin Park
+- Jade Bird covering "Walk Like an Egyptian" by The Bangles
+- Ty Segall covering "Low Rider" by War
+- Poppy covering "Metal" by Gary Numan
+- Kobra and the Lotus covering "The Chain" by Fleetwood Mac
+- Jack White covering "Pablo Picasso" by Jonathan Richman
+  Louis Bertignac covering "Chaque Mot ('Every Breath You Take')" - by The Police
+- Of Mice & Men covering "Money" by Pink Floyd
+- Frayle covering "Wandering Star" by Portishead

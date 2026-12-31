@@ -1,11 +1,12 @@
 ---
 title: "When will iTunes grow up?"
 pubDatetime: 2007-02-09T12:00:00Z
-description: "As I've written about previously, I'm ripping my entire CD collection to mp3. Currently I've got about 33,000 tracks in mp3 format. At home, I don't u"
+description: "As I've written about previously, I'm ripping my entire CD collection to mp3."
 tags:
   - "apple"
   - "itunes"
   - "mp3"
+  - "music"
 ---
 
 As I've written about previously, I'm ripping my entire CD collection to mp3. Currently I've got about 33,000 tracks in mp3 format. At home, I don't use any library or database software; I just use TiVo to browse and playback. (TiVo's browsing interface isn't great for large collections either, but that's a topic for another day.)

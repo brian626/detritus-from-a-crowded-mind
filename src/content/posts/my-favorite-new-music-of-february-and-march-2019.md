@@ -1,9 +1,11 @@
 ---
 title: "My Favorite New Music of February and March 2019"
 pubDatetime: 2019-03-31T12:00:00Z
-description: "So it turns out that taking a new job has a significant impact on one's ability to listen to and write about new music Who woulda guessed..."
+description: "So it turns out that taking a new job has a significant impact on one's ability to listen to and write about new music."
 tags:
-  - "journal"
+  - "music"
+  - "best-of"
+  - "2019"
 ---
 
 So it turns out that taking a new job has a significant impact on one's ability to listen to and write about new music! Who woulda guessed...

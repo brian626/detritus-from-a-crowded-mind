@@ -1,7 +1,7 @@
 ---
 title: "Ripping the world, part 1"
 pubDatetime: 2007-01-24T12:00:00Z
-description: "When my second child came along, I had to give up my office, and with it, much of my personal storage space. One casualty was my CD racks, which held "
+description: "Digitizing a large music collection"
 tags:
   - "cd-ripping"
   - "large-scale-cd-ripping"

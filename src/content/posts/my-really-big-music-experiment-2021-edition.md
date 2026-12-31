@@ -1,9 +1,11 @@
 ---
 title: "My Really Big Music Experiment, 2021 Edition"
 pubDatetime: 2022-02-06T12:00:00Z
-description: "It's that time of year again Well, to be honest, it's way past time  February is far too late to be talking about last year's listening activities. Bu"
+description: "2021 adventures in listening"
 tags:
-  - "journal"
+  - "music"
+  - "2021"
+  - "really-big-music-experiment"
 ---
 
 It's that time of year again! Well, to be honest, it's way past time - February is far too late to be talking about last year's listening activities. But what does time really mean any more?

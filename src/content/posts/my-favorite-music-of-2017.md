@@ -1,17 +1,18 @@
 ---
 title: "My Favorite Music of 2017"
 pubDatetime: 2019-01-08T12:00:00Z
-description: "Jumping in the wayback machine, here were my favorite albums of 2017 in alphabetical order. A year later, I'd say these have all held up pretty well, "
+description: "Jumping in the wayback machine, here were my favorite albums of 2017 in alphabetical order."
 tags:
   - "music"
   - "best-of"
+  - "2017"
 ---
 
 Jumping in the wayback machine, here were my favorite albums of 2017 (in alphabetical order.) A year later, I'd say these have all held up pretty well, though I haven't gone back to the King Woman album in a while.
 
 I've had the great pleasure of seeing Elder, The Feelies, Monolord, and Priests perform live in the last year or so. Super psyched about Elder and Monolord playing [DesertFest NYC](https://www.desertfest.nyc/) in April along with Windhand, the Skull, and others!!
 
-**Top 10**
+## **Top 10**
 
 [Elder - Reflections Of A Floating World](https://beholdtheelder.bandcamp.com/album/reflections-of-a-floating-world)
 
@@ -35,7 +36,7 @@ I've had the great pleasure of seeing Elder, The Feelies, Monolord, and Priests 
 
  
 
-**Honorable Mentions**
+## **Honorable Mentions**
 
 [The Mountain Goats - Goths](https://themountaingoats.bandcamp.com/album/goths)
 

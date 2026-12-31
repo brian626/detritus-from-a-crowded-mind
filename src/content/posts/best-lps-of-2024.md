@@ -1,7 +1,7 @@
 ---
 title: "Best LPs of 2024"
 pubDatetime: 2025-03-07T12:00:00Z
-description: "It's finally time to unveil my favorite fulllength recordings of last year. All told, I found 127 albums that I liked well enough to listen to repeate"
+description: "It's finally time to unveil my favorite fulllength recordings of last year."
 tags:
   - "music"
   - "2024"
@@ -68,103 +68,103 @@ What were your favorite albums of the year? Thanks for reading and rock on!
 
 **The Best of the Rest**
 
-Acid Arno - Terra  
-Acid Mammoth - Supersonic Megafuana Collision  
-Aquanaut - Aquanaut  
-Armagh - Exclamation Po!nt  
-Ascia - The Wandering Warrior  
-Astral Azif - Tales of Madness  
-Astrochemists - Ad Astra  
-Astrochemists - Moons of Saturn  
-Bigmutha - sleep paralysis  
-Black Sites - The Promised Land?  
-Black Totem - III: Sacrifice Tonite  
-Body Count - Merciless  
-Brant Bjork Trio - Once Upon A Time in the Desert  
-Buskas - Buskas  
-Carbon Decoy - Superstition Plagues the Purity of All  
-Chainwind Ritual - Untitled I  
-Chat Pile - Cool World  
-Clouds Taste Satanic - 79 A.E.  
-Commoner - A Commoners Quest  
-Cosmic Fall - Back Where the Fire Flows  
-CostaSol - Sands charmer  
-Curse the Son - Delirium  
-Dead Sacraments - The Pale Temple and Others  
-Deaf Lizard - The Last Odyssey  
-Demon & Eleven Children - Demonic Fascination  
-Demonio - Acid Rain  
-Deserts of Mars - Dead Planet Exodus  
-Dope Purple & Berserk - This Is The Harsh Trip For New Psyche  
-Dope Smoker - Wolf's Castle  
-Dopethrone - Broke Sabbath  
-Dos Brujos - Alles  
-Dos Brujos - Deru  
-Dos Brujos - Elementa  
-Dos Brujos - S​ó​lido  
-Dozethrone - Departure of Souls  
-Dozethrone - Doom Is in Our Hands  
-Dozethrone - The Longer the Suffering  
-Dunerider - Long trip  
-Eagle Twin & The Otolith - Legends of the Desert: Volume 4  
-Elephant Tree / Lowrider - The Long Forever  
-Fu Manchu - The Return of Tomorrow  
-Ghosts of Glaciers - Eternal  
-Goat Major - Ritual  
-Grave Next Door - Sorry No Candy  
-Gravity Well - Negative Space  
-Green Prophet - Apus  
-Haunt - Dreamers  
-Hekate - House of Solomon  
-Inche Kai Che - Transmutaci​ó​n  
-Iron Blanket - Astral Wanderer  
-Kevin und die tätowierte Vollzeitmutter - Butter bei die Fische  
-Knocked Loose - You Won't Go Before You're Supposed To  
-Longheads - Layers Of Wax  
-Loud - Super Heavy Doom  
-Mang Ont - Külmavärinad  
-Mean Mistreater - Razor Wire  
-Methadone Skies - Spectres at Dawn  
-Mountain Caller - Chronicle II: Hypergenesis  
-Oceanator - Everything is Love and Death  
-𝖔𝖉𝖆 - Bloodstained  
-Old Horn Tooth - Mourning Light  
-Outer Head - Cosmic Vibrator  
-Parsnip - Behold  
-Power Plant - To Human Nature  
-Religious Observance - 7 Years Of Neglect  
-Rezn - Burden  
-Rifflord - 39 Serpent Power  
-Ritual Service - Acid Cult  
-Robot God - Portal Within  
-Robot God - Subconscious Awakening  
-Roots Architects - From Then 'Til Now  
-Samsara Joyride - The Subtle & The Dense  
-Saturnalia Temple - Paradigm Call  
-Scorched Oak - Perception  
-Shellac - To All Trains  
-Shi - 死 - Pure Disgust  
-Slor - Journey To The Space Temple  
-Slow Green Thing - Wetterwarte / Waltherstrasse  
-Slower - Rage And Ruin  
-Slower - Slower  
-SlowRepeaT - Abra Cannabra  
-Spacetrippers - Constellatio Sonoriis  
-Sun Moon Holy Cult - Sun Moon Holy Cult  
-The Clamps - Megamouth  
-The Cosmic Dead - Infinite Peaks  
-The Exorzist III - Fourth Coming  
-The Freak Folk of Mangrovia - Tales from Beyond the Firmament  
-The Hell Hole Store - H. E. Double Hockey Sticks  
-The Linda Lindas - No Obligation  
-Tombweed - Come With Us  
-Trillion Ton Beryllium Ships - The Mind Like Fire Unbound  
-Tripping Haze Ceremony - Indicat  
-Typhuzz - Typhuzz Album  
-Ufomammut - Hidden  
-Unto Others - Never, Neverland  
-Valley of the Sluts - Rise of the Slut  
-Void Sinker - Stuck  
-Weedow - Weedow  
-Witch Vomit - Funeral Sanctum  
-WyndRider - Revival
+- Acid Arno - Terra
+- Acid Mammoth - Supersonic Megafuana Collision
+- Aquanaut - Aquanaut
+- Armagh - Exclamation Po!nt
+- Ascia - The Wandering Warrior
+- Astral Azif - Tales of Madness
+- Astrochemists - Ad Astra
+- Astrochemists - Moons of Saturn
+- Bigmutha - sleep paralysis
+- Black Sites - The Promised Land?
+- Black Totem - III: Sacrifice Tonite
+- Body Count - Merciless
+- Brant Bjork Trio - Once Upon A Time in the Desert
+- Buskas - Buskas
+- Carbon Decoy - Superstition Plagues the Purity of All
+- Chainwind Ritual - Untitled I
+- Chat Pile - Cool World
+- Clouds Taste Satanic - 79 A.E.
+- Commoner - A Commoners Quest
+- Cosmic Fall - Back Where the Fire Flows
+- CostaSol - Sands charmer
+- Curse the Son - Delirium
+- Dead Sacraments - The Pale Temple and Others
+- Deaf Lizard - The Last Odyssey
+- Demon & Eleven Children - Demonic Fascination
+- Demonio - Acid Rain
+- Deserts of Mars - Dead Planet Exodus
+- Dope Purple & Berserk - This Is The Harsh Trip For New Psyche
+- Dope Smoker - Wolf's Castle
+- Dopethrone - Broke Sabbath
+- Dos Brujos - Alles
+- Dos Brujos - Deru
+- Dos Brujos - Elementa
+- Dos Brujos - S​ó​lido
+- Dozethrone - Departure of Souls
+- Dozethrone - Doom Is in Our Hands
+- Dozethrone - The Longer the Suffering
+- Dunerider - Long trip
+- Eagle Twin & The Otolith - Legends of the Desert: Volume 4
+- Elephant Tree / Lowrider - The Long Forever
+- Fu Manchu - The Return of Tomorrow
+- Ghosts of Glaciers - Eternal
+- Goat Major - Ritual
+- Grave Next Door - Sorry No Candy
+- Gravity Well - Negative Space
+- Green Prophet - Apus
+- Haunt - Dreamers
+- Hekate - House of Solomon
+- Inche Kai Che - Transmutaci​ó​n
+- Iron Blanket - Astral Wanderer
+- Kevin und die tätowierte Vollzeitmutter - Butter bei die Fische
+- Knocked Loose - You Won't Go Before You're Supposed To
+- Longheads - Layers Of Wax
+- Loud - Super Heavy Doom
+- Mang Ont - Külmavärinad
+- Mean Mistreater - Razor Wire
+- Methadone Skies - Spectres at Dawn
+- Mountain Caller - Chronicle II: Hypergenesis
+- Oceanator - Everything is Love and Death
+- 𝖔𝖉𝖆 - Bloodstained
+- Old Horn Tooth - Mourning Light
+- Outer Head - Cosmic Vibrator
+- Parsnip - Behold
+- Power Plant - To Human Nature
+- Religious Observance - 7 Years Of Neglect
+- Rezn - Burden
+- Rifflord - 39 Serpent Power
+- Ritual Service - Acid Cult
+- Robot God - Portal Within
+- Robot God - Subconscious Awakening
+- Roots Architects - From Then 'Til Now
+- Samsara Joyride - The Subtle & The Dense
+- Saturnalia Temple - Paradigm Call
+- Scorched Oak - Perception
+- Shellac - To All Trains
+- Shi - 死 - Pure Disgust
+- Slor - Journey To The Space Temple
+- Slow Green Thing - Wetterwarte / Waltherstrasse
+- Slower - Rage And Ruin
+- Slower - Slower
+- SlowRepeaT - Abra Cannabra
+- Spacetrippers - Constellatio Sonoriis
+- Sun Moon Holy Cult - Sun Moon Holy Cult
+- The Clamps - Megamouth
+- The Cosmic Dead - Infinite Peaks
+- The Exorzist III - Fourth Coming
+- The Freak Folk of Mangrovia - Tales from Beyond the Firmament
+- The Hell Hole Store - H. E. Double Hockey Sticks
+- The Linda Lindas - No Obligation
+- Tombweed - Come With Us
+- Trillion Ton Beryllium Ships - The Mind Like Fire Unbound
+- Tripping Haze Ceremony - Indicat
+- Typhuzz - Typhuzz Album
+- Ufomammut - Hidden
+- Unto Others - Never, Neverland
+- Valley of the Sluts - Rise of the Slut
+- Void Sinker - Stuck
+- Weedow - Weedow
+- Witch Vomit - Funeral Sanctum
+- WyndRider - Revival

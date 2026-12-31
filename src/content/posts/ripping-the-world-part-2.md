@@ -1,7 +1,7 @@
 ---
 title: "Ripping the world, part 2"
 pubDatetime: 2007-01-25T12:00:00Z
-description: "Now that I'd chosen a format, I was ready to begin. I quickly realized, however, that my customary techniques needed some refining for largescale ripp"
+description: "Digitizing a large music collection, part 2"
 tags:
   - "cd-ripping"
   - "large-scale-cd-ripping"

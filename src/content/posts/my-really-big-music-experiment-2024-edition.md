@@ -1,7 +1,7 @@
 ---
 title: "My Really Big Music Experiment, 2024 Edition"
 pubDatetime: 2025-01-31T12:00:00Z
-description: "Hey everybody Thanks for tuning in for my latest ramblings about music. For those of you joining for the first time, I've been on a mission since 2018"
+description: "The experiment continues in 2024"
 tags:
   - "music"
   - "2024"
