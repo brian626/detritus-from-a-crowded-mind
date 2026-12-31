@@ -9,12 +9,12 @@ tags:
 
 So...2020's finally over. (And so is January 2021, but let's not worry about that right now...) Writing about music has felt pretty irrelevant compared to everything going on in the world - with some welcome exceptions, such as Tracy Wilson's [Turntable Report](https://tinyletter.com/turntablereport) - but at least sheltering at home gave me plenty of opportunities to fill my ears with new music! Here are my stats from last year:
 
-| **Status** | **Count** | **Percentage** |
-| --- | --- | --- |
-| Liked it | 192 | 6% |
-| Thought it was okay | 1000 | 34% |
-| Didn't like it | 1768 | 60% |
-| Total | 2960 |  |
+| **Status**          | **Count** | **Percentage** |
+| ------------------- | --------- | -------------- |
+| Liked it            | 192       | 6%             |
+| Thought it was okay | 1000      | 34%            |
+| Didn't like it      | 1768      | 60%            |
+| Total               | 2960      |                |
 
 [Like last year](https://detritusfromacrowdedmind.wordpress.com/2020/01/18/my-really-big-music-experiment-2019-edition/), I completely failed in my goal to reduce the overall number of albums I heard. I suspect the pandemic played a major role in that - not only did I have more time than ever to keep my headphones clamped on tight, but it feels like musicians were forced to shift their time and energy (as well as their revenue stream, unfortunately) from touring to recording. For my part, since I wasn't buying tickets or going to clubs, I bought a **lot** more music this year. [Bandcamp Fridays](https://daily.bandcamp.com/features/bandcamp-fridays-2021) made that easier than ever!
 

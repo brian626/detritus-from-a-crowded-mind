@@ -12,12 +12,12 @@ So how did I do this year? Strangely, I think I both failed and succeeded. In ra
 
 On to the numbers!
 
-|  | Count | Percentage |
-| --- | --- | --- |
-| Like | 156 | 6% |
-| Okay | 752 | 28% |
-| Don't Like | 1800 | 66% |
-| Total | 2708 |  |
+|            | Count | Percentage |
+| ---------- | ----- | ---------- |
+| Like       | 156   | 6%         |
+| Okay       | 752   | 28%        |
+| Don't Like | 1800  | 66%        |
+| Total      | 2708  |            |
 
 Here's where things get **REALLY** weird - rounded to the nearest percentage point, my like/okay/don't like statistics are _exactly_ the same as in 2018. I don't believe in coincidences, so there's got to be some rationale behind this consistency. My tastes in music haven't really changed; I did listen to more jazz and ambient this year, but most of those albums ended up not doing anything for me. Nothing that ended up on my 2019 best-of list would have been out of place in the past.
 

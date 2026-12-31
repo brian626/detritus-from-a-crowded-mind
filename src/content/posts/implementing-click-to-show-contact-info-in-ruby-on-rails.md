@@ -1,7 +1,7 @@
 ---
-title: "Implementing \"Click to show contact info\" in Ruby on Rails"
+title: 'Implementing "Click to show contact info" in Ruby on Rails'
 pubDatetime: 2015-03-06T12:00:00Z
-description: "I've been looking at Craigslist a lot lately, and one cool feature they have is the \"Click to show contact info\" functionality that hides email addres"
+description: 'I''ve been looking at Craigslist a lot lately, and one cool feature they have is the "Click to show contact info" functionality that hides email addres'
 tags:
   - "coding"
   - "click-to-show"
@@ -14,7 +14,7 @@ I've been looking at Craigslist a lot lately, and one cool feature they have is 
 
 \[Note: New or changed code is **bold and green**.\]
 
-1) Create a new Rails app and add a Person model:
+1. Create a new Rails app and add a Person model:
 
 ```
 $ rails new phonebook
@@ -23,7 +23,7 @@ $ rails generate scaffold Person email:string phone:string
 $ rake db:migrate
 ```
 
-2) Add a route for getting the person's contact info:
+2. Add a route for getting the person's contact info:
 
 `**config/routes.rb**`
 
@@ -31,7 +31,7 @@ $ rake db:migrate
 get "people/:id/get_contact_info" => "people#get_contact_info"
 ```
 
-3) Implement the route in the controller:
+3. Implement the route in the controller:
 
 `**app/controllers/people_controller.rb**`
 
@@ -45,7 +45,7 @@ def get_contact_info
 end
 ```
 
-4) Finally, call the route from the view with a little bit of jQuery ajax:
+4. Finally, call the route from the view with a little bit of jQuery ajax:
 
 `**app/views/people/show.html.erb**`
 
@@ -79,4 +79,4 @@ $('.show_info').click(function() {
 });
 ```
 
-5) Start up the app, navigate to `"localhost:3000/people"`, create a person, and click to see the magic!
+5. Start up the app, navigate to `"localhost:3000/people"`, create a person, and click to see the magic!

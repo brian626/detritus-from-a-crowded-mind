@@ -16,13 +16,13 @@ But enough about that, let's talk about music! I'm finding that writing about ev
 Lovely album of French indie pop, mixed with a little twee and a touch of 60s garage and 50s girl groups. The strong songwriting and musicianship keep it from being lightweight, but this is a fun and easy repeat listen.
 
 [Deathwhite - Grave Image](https://deathwhite.bandcamp.com/album/grave-image)  
-If you need an antidote to **Juillet**'s sweetness, this will probably do the trick. Morose and mournful, doomy and gothic, it's just the thing to help you revel in your winter blues. The clean vocals remind me of Katatonia. maybe even a bit of Cathedral or Candlemass.  
-  
+If you need an antidote to **Juillet**'s sweetness, this will probably do the trick. Morose and mournful, doomy and gothic, it's just the thing to help you revel in your winter blues. The clean vocals remind me of Katatonia. maybe even a bit of Cathedral or Candlemass.
+
 [Canshaker Pi - Okay Decay  
 ](https://open.spotify.com/album/0s7vs5mfEydF1SyDQYzyE7)This is kind of a weird one. Canshaker Pi are a Dutch band whose album was produced by Pavement's Stephen Malkmus, and they've definitely got the slacker vibe going. But they mix in a lot of influences, like the casual swagger of the Strokes, the rhythm and repetition of the Fall, some Oasis-ish Britpop melody, and even a little of Protomartyr's absurdish lyrics.
 
-Runners-up of the month...  
-  
+Runners-up of the month...
+
 [Haunt - Mind Freeze](https://hauntthenation.bandcamp.com/album/mind-freeze) (Trevor William Church can do no wrong!)  
 [Hot Mauve - Saucers](https://hotmauve.bandcamp.com/album/saucers) (Instrumental garage rock)  
 [Ryte - Ryte](https://heavypsychsoundsrecords.bandcamp.com/album/ryte-ryte) (Heavy stoner psych)  

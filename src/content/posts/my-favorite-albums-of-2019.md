@@ -6,8 +6,8 @@ tags:
   - "journal"
 ---
 
-Given that it's already two-plus weeks into the new year, I need to stop dithering and put out my top 20 21 albums of the year. So here they are! No ordering is implied.  
-  
+Given that it's already two-plus weeks into the new year, I need to stop dithering and put out my top 20 21 albums of the year. So here they are! No ordering is implied.
+
 John Garcia - John Garcia and the Band of Gold  
 Bongtower - Altered States  
 Yugen Blakrok - Anima Mysterium  
@@ -30,8 +30,8 @@ Monolord - No Comfort
 clipping. - There Existed An Addiction to Blood  
 Purple Mountains - Purple Mountains
 
-And the runners-up...  
-  
+And the runners-up...
+
 The Red Widows - Fuzzifixion  
 Yatra - Death Ritual  
 Dead Witches - The Final Exorcism  
@@ -55,8 +55,8 @@ Looprider - Ouroboros
 Cloak - The Burning Dawn  
 Blood Incantation - Hidden History of the Human Race
 
-Top 20 Playlist: https://open.spotify.com/playlist/4DqilCgnq5ANp8qSJQujNS?si=DUILm\_K\_RAGzlckNlFoyhQ  
-  
-Top 20 Playlist, no-metal edition: https://open.spotify.com/playlist/1Ku1yoe6D35E3FggvNASIO?si=l909Q7U1QxOVO61PQ0YCsQ  
-  
+Top 20 Playlist: https://open.spotify.com/playlist/4DqilCgnq5ANp8qSJQujNS?si=DUILm\_K\_RAGzlckNlFoyhQ
+
+Top 20 Playlist, no-metal edition: https://open.spotify.com/playlist/1Ku1yoe6D35E3FggvNASIO?si=l909Q7U1QxOVO61PQ0YCsQ
+
 Top 20 Playlist, all-metal edition: https://open.spotify.com/playlist/5SuGof3bFG1mksd4UGjG72?si=ZGPsrXi5RzWQTRK68G4E5g

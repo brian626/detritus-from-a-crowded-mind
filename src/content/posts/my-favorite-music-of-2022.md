@@ -15,26 +15,26 @@ A few interesting(?) statistics...
 - 26% are debut LPs (I don't count singles or demos as debuts)
 
 - The bands are from 30 different countries
-    
-    - USA: 88
-    
-    - UK: 14
-    
-    - Canada, Mexico: 11 each
-    
-    - Italy: 10
-    
-    - France, Germany: 8
-    
-    - Argentina, Finland: 6
-    
-    - Hungary, Poland, Sweden: 4
-    
-    - Australia, Brazil, The Netherlands, Russia, Spain: 3
-    
-    - Austria, Japan, Norway, Ukraine: 2
-    
-    - Chile, Denmark, Estonia, Indonesia, Jamaica, Malaysia, Mongolia, Portugal, Thailand: 1
+
+  - USA: 88
+
+  - UK: 14
+
+  - Canada, Mexico: 11 each
+
+  - Italy: 10
+
+  - France, Germany: 8
+
+  - Argentina, Finland: 6
+
+  - Hungary, Poland, Sweden: 4
+
+  - Australia, Brazil, The Netherlands, Russia, Spain: 3
+
+  - Austria, Japan, Norway, Ukraine: 2
+
+  - Chile, Denmark, Estonia, Indonesia, Jamaica, Malaysia, Mongolia, Portugal, Thailand: 1
 
 Now, onto the music!
 
@@ -44,11 +44,11 @@ Now, onto the music!
 Ain't no coke like Space Coke! Fuzzy, distorted psych that includes a _choice_ Danzig cover.
 
 [Bongtower - Oscillator II  
-](https://bongtower.bandcamp.com/album/oscillator-ii)Space-themed stoner doom, but space in the solar system, Mariner mission sense.  
-  
+](https://bongtower.bandcamp.com/album/oscillator-ii)Space-themed stoner doom, but space in the solar system, Mariner mission sense.
+
 Dread Bong - Dread Bong  
-This has vanished from the world but thankfully I bought and downloaded it from Bandcamp. An unholy combination of Merzbow, Sunn O))), and My Bloody Valentine.  
-  
+This has vanished from the world but thankfully I bought and downloaded it from Bandcamp. An unholy combination of Merzbow, Sunn O))), and My Bloody Valentine.
+
 [Legendarium - Under the Spell of Destruction](https://legendarium.bandcamp.com/album/under-the-spell-of-destruction)  
 For anyone who thinks metal can't be fun, I give you Legendarium. Super fun, catchy, and riff-tastic.  
 [  
@@ -56,20 +56,20 @@ For anyone who thinks metal can't be fun, I give you Legendarium. Super fun, cat
 Mellow but not sleepy stoner doom. I didn't love their 2020 debut but this one is great.  
 [  
 ](https://fostermother.bandcamp.com/album/the-ocean)[Messa - Clos](https://messaproject.bandcamp.com/album/close)e[  
-](https://messaproject.bandcamp.com/album/close)Amazing difficult-to-categorize Italian band who recently survived a horrible car accident. Dark, soaring, powerful stuff.  
-  
+](https://messaproject.bandcamp.com/album/close)Amazing difficult-to-categorize Italian band who recently survived a horrible car accident. Dark, soaring, powerful stuff.
+
 [Mammoth Weed Wizard Bastard - The Harvest  
-](https://mammothweedwizardbastard.bandcamp.com/album/the-harvest)My second-favorite Welsh band returns with another album of spacey, ethereal vocals over melodic doom.  
-  
+](https://mammothweedwizardbastard.bandcamp.com/album/the-harvest)My second-favorite Welsh band returns with another album of spacey, ethereal vocals over melodic doom.
+
 [Oceanator - Nothing's Ever Fine  
-](https://oceanator.bandcamp.com/album/nothings-ever-fine)Oceanator has made some of the best indie rock I've heard the last few years.  
-  
+](https://oceanator.bandcamp.com/album/nothings-ever-fine)Oceanator has made some of the best indie rock I've heard the last few years.
+
 [Wo Fat - The Singularity](https://wofat.bandcamp.com/album/the-singularity)  
 Perfect specimen of stoner rock from Texas.  
 [  
 ](https://wofat.bandcamp.com/album/the-singularity)[Peth - Merchant Of Death  
-](https://peth.bandcamp.com/album/merchant-of-death)Old-school doom done right!  
-  
+](https://peth.bandcamp.com/album/merchant-of-death)Old-school doom done right!
+
 [Horsegirl - Versions Of Modern Performance](https://thisishorsegirl.bandcamp.com/album/versions-of-modern-performance)  
 Incredible debut album of art/indie-rock from three Chicago teens. Can't wait to hear what they do next! Great taste in covers too; they nail "It's Obvious" by Au Pairs and "History Lesson Part 2" by the Minutemen.  
 [  
@@ -83,22 +83,22 @@ The last track on this, "grimace\_smoking\_weed.jpeg" is the most disturbing son
 Tasty proto-doom with plenty of originality.  
 [  
 ](https://earlymoods.bandcamp.com/album/early-moods)[The Casual Dots - Sanguine Truth  
-](https://thecasualdots.bandcamp.com/album/sanguine-truth-2)This was a very welcome surprise! 18 years after their amazing indie rock debut, the Casual Dots return and sound as fresh as ever.  
-  
+](https://thecasualdots.bandcamp.com/album/sanguine-truth-2)This was a very welcome surprise! 18 years after their amazing indie rock debut, the Casual Dots return and sound as fresh as ever.
+
 [Amon Acid - Cosmogony  
-](https://amonacid.bandcamp.com/album/cosmogony)Druggy, occult psych doom - right up my alley!  
-  
+](https://amonacid.bandcamp.com/album/cosmogony)Druggy, occult psych doom - right up my alley!
+
 [Elder - Innate Passage](https://beholdtheelder.bandcamp.com/album/innate-passage)  
 I like heavy psych, and a dash of prog can liven things up as long as it stays wild. Elder continues to push boundaries and blow minds.  
 [  
 ](https://beholdtheelder.bandcamp.com/album/innate-passage)[The Mountain Goats - Bleed Out](https://themountaingoats.bandcamp.com/album/bleed-out)  
-My favorite tMG album in a while - I've been a fan since the 90s and nothing will ever surpass _Sweden_, _All Hail West Texas_, or _Full Force Galesburg_, but John Darnielle and the boys have put out a solid record with fine musicianship and great lyrics.  
-  
+My favorite tMG album in a while - I've been a fan since the 90s and nothing will ever surpass _Sweden_, _All Hail West Texas_, or _Full Force Galesburg_, but John Darnielle and the boys have put out a solid record with fine musicianship and great lyrics.
+
 [Eric Wagner - The Lonely Light Of Mourning](https://ericwagner.bandcamp.com/album/wagner-in-the-lonely-light-of-mourning)  
-RIP to Eric Wagner of the mighty Trouble and The Skull. I had the great privilege of seeing The Skull at Desertfest NYC 2019 and will miss him greatly.  
-  
+RIP to Eric Wagner of the mighty Trouble and The Skull. I had the great privilege of seeing The Skull at Desertfest NYC 2019 and will miss him greatly.
+
 [Nonoïse - Beetah Duh’Dhul’](https://nonoisesludge.bandcamp.com/album/beetah-duh-dhul-4)  
-I'm not sure I understand what's going on in this massively heavy and massively weird record, but I like it!  
+I'm not sure I understand what's going on in this massively heavy and massively weird record, but I like it!
 
 ## LPs - Honorable Mention
 

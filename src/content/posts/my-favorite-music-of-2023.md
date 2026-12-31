@@ -12,32 +12,32 @@ It's that time of year again, besties! Time to reflect on another trip around th
 
 **LPs**  
 [Outer Head - Delirium](https://outerhead.bandcamp.com/album/delirium)  
-This is most or all of the same folks as Amon Acid, whose 2022 album [Cosmogony](https://amonacid.bandcamp.com/album/cosmogony) I loved. There's not a ton of difference between Amon Acid and Outer Head, but when the music is this good, who cares? Heavy psych, stoner, doom...pushes ALL my buttons.  
-  
+This is most or all of the same folks as Amon Acid, whose 2022 album [Cosmogony](https://amonacid.bandcamp.com/album/cosmogony) I loved. There's not a ton of difference between Amon Acid and Outer Head, but when the music is this good, who cares? Heavy psych, stoner, doom...pushes ALL my buttons.
+
 [Church of Misery - Born Under A Mad Sign](https://open.spotify.com/album/3A4m3zYV3L50T9Y0Ea3mdj?si=cKSKnlV3TkO8bamR679zWw)  
 Another gem from this long-running Japanese doom outfit. You might think their schtick of naming songs after serial killers would get old, but sadly I suppose the list of serial killers won't ever run out. (Please don't add to the list!)  
 [  
 ](https://open.spotify.com/album/3A4m3zYV3L50T9Y0Ea3mdj?si=cKSKnlV3TkO8bamR679zWw)[Jeff Rosenstock - HELLMODE](https://jeffrosenstock.bandcamp.com/album/hellmode)  
-I've been aware of Jeff Rosenstock for a while, but had never gotten around to giving his albums a chance. My mistake - this is great! Clever, heartfelt punk rock. Couldn't put it any better than what's on his Bandcamp page: "Jeff Rosenstock makes increasingly chaotic albums for an increasingly chaotic world."  
-  
+I've been aware of Jeff Rosenstock for a while, but had never gotten around to giving his albums a chance. My mistake - this is great! Clever, heartfelt punk rock. Couldn't put it any better than what's on his Bandcamp page: "Jeff Rosenstock makes increasingly chaotic albums for an increasingly chaotic world."
+
 [Screaming Females - Desire Pathway](https://screamingfemales.bandcamp.com/album/desire-pathway)  
-Unfortunately, the band broke up in late 2023 after eight albums of fiery, guitar-centered indie rock. I was fortunate enough to catch them opening for the Breeders last fall and I look forward to Marissa Paternoster's next band!  
-  
+Unfortunately, the band broke up in late 2023 after eight albums of fiery, guitar-centered indie rock. I was fortunate enough to catch them opening for the Breeders last fall and I look forward to Marissa Paternoster's next band!
+
 [Cable Ties - All Her Plans](https://cableties.bandcamp.com/album/all-her-plans)  
-No less a luminary than Henry Rollins is aboard the Cable Ties bandwagon but there's plenty of room for new fans of this Australian band. Their second album is fantastic, wiry punk rock with a riot grrl feel. They did a short U.S. tour recently and I'm still kicking myself that I couldn't make it!  
-  
+No less a luminary than Henry Rollins is aboard the Cable Ties bandwagon but there's plenty of room for new fans of this Australian band. Their second album is fantastic, wiry punk rock with a riot grrl feel. They did a short U.S. tour recently and I'm still kicking myself that I couldn't make it!
+
 [Acid King - Beyond Vision](https://acidking.bandcamp.com/album/beyond-vision)  
-Eight long years since their last album, Lori S. and her bandmates pick up right where they left off with this fuzz-drenched stoner doom masterpiece. Hard to believe they've been at it for thirty years now!  
-  
+Eight long years since their last album, Lori S. and her bandmates pick up right where they left off with this fuzz-drenched stoner doom masterpiece. Hard to believe they've been at it for thirty years now!
+
 [Benthic Realm - Vessel](https://benthicrealm.bandcamp.com/album/vessel)  
-Last we heard from this Boston-area band in 2018, it was with the promising [We Will Not Bow](https://benthicrealm.bandcamp.com/album/we-will-not-bow) EP. Five years later, though, they present a stunner! Melodic, dark, and doomy with fantastic vocals.  
-  
+Last we heard from this Boston-area band in 2018, it was with the promising [We Will Not Bow](https://benthicrealm.bandcamp.com/album/we-will-not-bow) EP. Five years later, though, they present a stunner! Melodic, dark, and doomy with fantastic vocals.
+
 [Lewsberg - Out And About](https://lewsberg.bandcamp.com/album/out-and-about)  
-I came very close to missing Lewsberg playing at one of my favorite Boston venues (the Middle East Upstairs) a few months ago but thankfully heard about the gig just in time. Live, they are just as charmingly quirky as their recorded work. Their music owes a heavy debt to the Velvet Underground, including a female drummer with a minimalist style, but I just can't get enough of their sonic vignettes.  
-  
+I came very close to missing Lewsberg playing at one of my favorite Boston venues (the Middle East Upstairs) a few months ago but thankfully heard about the gig just in time. Live, they are just as charmingly quirky as their recorded work. Their music owes a heavy debt to the Velvet Underground, including a female drummer with a minimalist style, but I just can't get enough of their sonic vignettes.
+
 [HIBUSHIBIRE秘部痺れ - Magical Metamorphosis Third Eye](https://hibushibire.bandcamp.com/album/magical-metamorphosis-third-eye)  
-Fellow fans of heavy freak-out psych, rejoice! The four-year wait for a new album by these Japanese maniacs is finally here and it's just as great as we expected. Thankfully Hibushibire has kept us in the loop with their official bootleg releases (up to nine so far) but they're wizards in the studio too. Hopefully they can make it over to the U.S. sometime soon!  
-  
+Fellow fans of heavy freak-out psych, rejoice! The four-year wait for a new album by these Japanese maniacs is finally here and it's just as great as we expected. Thankfully Hibushibire has kept us in the loop with their official bootleg releases (up to nine so far) but they're wizards in the studio too. Hopefully they can make it over to the U.S. sometime soon!
+
 [Domkraft - Sonic Moons](https://domkraft.bandcamp.com/album/sonic-moons)  
 Another crusher from these Swedish spacey, sludgy doomsters. I bet they're fantastic live but I haven't had the chance to see them yet. Turn on, tune in, and drop out!
 
