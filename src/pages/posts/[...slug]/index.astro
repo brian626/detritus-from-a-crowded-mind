@@ -145,6 +145,10 @@ const ogImage = ogImageUrl
         class:list={[
           "w-full",
           "app-prose max-w-app",
+          {
+            "flyer-gallery-post":
+              getPostSlug(post.id, post.filePath) === "/punk-rock-gig-flyers",
+          },
           "prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)",
         ]}
       >
@@ -277,6 +281,31 @@ const ogImage = ogImageUrl
     }
   }
   attachCopyButtons();
+
+  function initFlyerGallery() {
+    const article = document.getElementById("article");
+    if (!article?.classList.contains("flyer-gallery-post")) return;
+
+    let gallery = null;
+    for (const child of Array.from(article.children)) {
+      const isImageParagraph =
+        child.matches("p") &&
+        child.children.length === 1 &&
+        child.firstElementChild?.matches("img");
+
+      if (isImageParagraph) {
+        if (!gallery) {
+          gallery = document.createElement("div");
+          gallery.className = "flyer-gallery";
+          child.before(gallery);
+        }
+        gallery.append(child);
+      } else {
+        gallery = null;
+      }
+    }
+  }
+  initFlyerGallery();
 
   /** Accessible image lightbox for article images. */
   function initLightbox() {

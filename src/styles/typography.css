@@ -5,6 +5,20 @@
   .app-prose {
     @apply prose;
 
+    &.flyer-gallery-post {
+      .flyer-gallery {
+        @apply my-6 grid grid-cols-2 gap-3 sm:grid-cols-3;
+      }
+
+      .flyer-gallery > p {
+        @apply bg-muted/50 m-0 flex aspect-[3/4] items-center justify-center p-2;
+      }
+
+      .flyer-gallery img {
+        @apply m-0 h-full w-full object-contain;
+      }
+    }
+
     h1,
     h2,
     h3,
