@@ -21,6 +21,11 @@ const { page } = Astro.props;
 
 const locale = Astro.currentLocale ?? config.site.lang;
 const t = useTranslations(locale);
+const drafts = import.meta.env.DEV
+  ? getSortedPosts(
+      await getCollection("posts", ({ data }) => data.draft === true)
+    )
+  : [];
 ---
 
 <Layout title={`${t.pages.postsTitle} | ${config.site.title}`}>
@@ -29,6 +34,16 @@ const t = useTranslations(locale);
   <Breadcrumb />
 
   <Main pageTitle={t.pages.postsTitle} pageDesc={t.pages.postsDesc}>
+    {drafts.length > 0 && (
+      <section class="mb-10">
+        <h2 class="text-xl font-semibold">Drafts ({drafts.length})</h2>
+        <ul>
+          {drafts.map(data => (
+            <Card {...data} variant="h3" />
+          ))}
+        </ul>
+      </section>
+    )}
     <ul>
       {page.data.map(data => (
         <Card {...data} />
