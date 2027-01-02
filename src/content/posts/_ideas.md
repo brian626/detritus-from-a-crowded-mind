@@ -10,11 +10,11 @@
 - The liberating freedom of quitting (a book, an activity, etc.)
 - Stroke and recovery
 - Gigography
-- Content from blogger, blogspot, twitter, etc?
+- AI "killing" software engineering, and whether SWE was so special to begin with
 
 In progress
-- Ticket stubs
 
 Written
 - Best-of-2025
 - Punk rock gig flyers
+- Ticket stubs
