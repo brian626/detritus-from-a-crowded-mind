@@ -13,7 +13,8 @@
 - Content from blogger, blogspot, twitter, etc?
 
 In progress
-- Punk rock gig flyers
+- Ticket stubs
 
 Written
 - Best-of-2025
+- Punk rock gig flyers
